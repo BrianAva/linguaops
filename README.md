@@ -6,8 +6,7 @@ An anonymized, multipage Streamlit toolkit that wires **Gemini** into practical,
 - **Internal Link Suggestions**: Suggest anchors and URLs from a set of candidate pages.
 - **SPL Helper**: Turn natural-language requests into **Splunk SPL**.
 
-> No company-specific names, domains, or datasets are included. Safe to publish on GitHub.
-
+ 
 ## Quickstart
 
 ```bash
