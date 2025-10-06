@@ -1,6 +1,6 @@
 # LinguaOps — Natural-Language Operators for Streamlit
 
-An anonymized, multipage Streamlit toolkit that wires **Gemini** into practical, production-friendly utilities:
+An multipage Streamlit toolkit that wires **Gemini** into practical, production-friendly utilities:
 
 - **Schema Generator**: Create JSON-LD for `Article`, `VideoObject`, and `FAQ`.
 - **Internal Link Suggestions**: Suggest anchors and URLs from a set of candidate pages.
